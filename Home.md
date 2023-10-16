@@ -22,9 +22,11 @@ Morpher only modifies bones via Translation, Rotation, and Scale. It does not ap
 
 ### Is Morpher easy to use?
 
-VERY easy! There are many base morphs for you to use already, and if they don't do exactly what you want, duplicating them and modifying should be a cinch. Most of the use-cases are already covered by the base morphs, so you can use them as templates to create your own!
+VERY easy! Setup is really simple in most cases and there are many base morphs for you to use already, and if they don't do exactly what you want, duplicating them and modifying should be a cinch. Most of the use-cases are already covered by the base morphs, so you can use them as templates to create your own!
 
 However, these base morphs are designed for UE5 Manny/Quinn. If your skeleton is different then they will need to be modified to support your skeleton. They expect a `spine_01` all the way through to `spine_05`, and the `spine_05` doesn't weight the chest and simply rotates the arms/neck/etc., which is something that Morpher takes advantage of. Feel free to jump in the Discord and show your character's skeleton if you are unsure of how much work or difficulty would be required.
+
+Furthermore, while Morpher is a simple anim graph node, some more complex anim graph setups can have requirements that may be difficult to understand. Lyra is a good example of this because their locomotion poses. Read the TODO to learn more.
 
 ### Does Morpher support Multiplayer?
 
@@ -50,7 +52,14 @@ TODO
 
 TODO
 
+### Does Morpher work with montages?
+
+Yes! However, you need to enable TODO
 
 ### Has Morpher been tested in packaged builds?
+
+### Does Morpher work with Lyra?
+
+Yes! Morpher specifically used Lyra as a testing ground to ensure it works in an actual game environment with multiplayer, weapon attachments, etc.
 
 Yes! Packages fine and runs as expected.
