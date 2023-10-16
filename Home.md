@@ -10,9 +10,21 @@ _**[Support Discord Server](https://discord.gg/rk3VRYv)**_
 
 ## Frequently Asked Questions
 
-### What is Morpher
+### What is Morpher?
 
-At it's core, Morpher is an animation pose.
+At it's core, Morpher is an animation pose. You can even think of it as applying an additive animation! Of course, Morpher is a lot more than that, the pose is generated procedurally rather than through an animation asset and is based on external data. It is a small and clean plugin despite it's inherently complex internal nature.
+
+And of course, it's primary purpose is to morph a skeletal mesh into something else to achieve an interesting variety of NPCs to fill your world, to allow players to customize their characters.
+
+### What is Morpher Not?
+
+Morpher only modifies bones via Translation, Rotation, and Scale. It does not apply any morph targets (aka blend shapes) or material parameters or textures. However, you can absolutely use the values you are passing to Morpher to drive these yourself! If you want to create The Hulk and have him hulk out, this is *exactly* how you would do it!
+
+### Is Morpher easy to use?
+
+VERY easy! There are many base morphs for you to use already, and if they don't do exactly what you want, duplicating them and modifying should be a cinch. Most of the use-cases are already covered by the base morphs, so you can use them as templates to create your own!
+
+However, these base morphs are designed for UE5 Manny/Quinn. If your skeleton is different then they will need to be modified to support your skeleton. They expect a `spine_01` all the way through to `spine_05`, and the `spine_05` doesn't weight the chest and simply rotates the arms/neck/etc., which is something that Morpher takes advantage of. Feel free to jump in the Discord and show your character's skeleton if you are unsure of how much work or difficulty would be required.
 
 ### Does Morpher support Multiplayer?
 
