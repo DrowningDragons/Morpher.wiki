@@ -22,7 +22,9 @@ Morpher only modifies bones via Translation, Rotation, and Scale. It does not ap
 
 ### Is Morpher easy to use?
 
-VERY easy! Setup is really simple in most cases and there are many base morphs for you to use already, and if they don't do exactly what you want, duplicating them and modifying should be a cinch. Most of the use-cases are already covered by the base morphs, so you can use them as templates to create your own!
+VERY easy!
+
+Setup is really simple in most cases and there are many base morphs for you to use already, and if they don't do exactly what you want, duplicating them and modifying should be a cinch. Most of the use-cases are already covered by the base morphs, so you can use them as templates to create your own!
 
 However, these base morphs are designed for UE5 Manny/Quinn. If your skeleton is different then they will need to be modified to support your skeleton. They expect a `spine_01` all the way through to `spine_05`, and the `spine_05` doesn't weight the chest and simply rotates the arms/neck/etc., which is something that Morpher takes advantage of. Feel free to jump in the Discord and show your character's skeleton if you are unsure of how much work or difficulty would be required.
 
