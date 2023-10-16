@@ -1,6 +1,6 @@
 # Welcome to the Morpher wiki!
 
-[Morpher on the Epic Marketplace](TODO)
+[Morpher on the Marketplace](TODO)
 
 # Frequently Asked Questions
 
