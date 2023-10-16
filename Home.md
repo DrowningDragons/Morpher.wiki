@@ -72,6 +72,8 @@ Yes! Both Morphs and MorphSets (TODO) can be changed during runtime. Read more h
 
 ### Has Morpher been tested in packaged builds?
 
+Yes! Prior to release, Morpher was packaged successfully in 5.1, 5.2, 5.3 without issues.
+
 ### Does Morpher work with Lyra?
 
 Yes! Morpher specifically used Lyra as a testing ground to ensure it works in an actual game environment with multiplayer, weapon attachments, etc.
