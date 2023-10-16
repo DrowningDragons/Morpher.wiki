@@ -56,6 +56,14 @@ TODO
 
 Yes! However, you need to enable TODO
 
+### Can I use Morpher to Shapeshift?
+
+Yes! There are two ways to make a character visibly change while playing the game.
+
+First, simply change the parameters that are driving Morpher with some interpolation for a smooth transition. This setup can be a bit more involved, but it has the advantage of allowing transitioning from one shape to another shape.
+
+Or, open up the anim graph and provide an alpha value or a bool value to the TODO on the anim node to toggle the change. Optionally you can add some interpolation here to save yourself from having to do it. Of course, this method implies the base pose has no morphs applied at all as we are transitioning from a disabled state to an enabled state.
+
 ### Can I change Morphs during runtime?
 
 Yes! Both Morphs and MorphSets (TODO) can be changed during runtime. Read more here TODO
