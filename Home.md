@@ -1,6 +1,8 @@
 # Welcome to the Morpher wiki!
 
-[Morpher on the Marketplace](TODO)
+_**[Morpher on the Marketplace](TODO)**_
+
+_[Support Discord Server](https://discord.gg/rk3VRYv)_
 
 ## Frequently Asked Questions
 
@@ -19,6 +21,10 @@ Breaking it down:
 ### Does Morpher support Saving & Loading
 
 Morpher 100% can be used with games that need to save and load data, but contains no code pertaining to this, because you would simply save the values yourself and apply them when you load the game. Easy!
+
+### Has Morpher been tested in packaged builds?
+
+Yes!
 
 ### Does Morpher work with attachments?
 
