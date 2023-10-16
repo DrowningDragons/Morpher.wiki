@@ -79,3 +79,9 @@ Yes! Prior to release, Morpher was packaged successfully in 5.1, 5.2, 5.3 withou
 Yes! Morpher specifically used Lyra as a testing ground to ensure it works in an actual game environment with multiplayer, weapon attachments, etc.
 
 Yes! Packages fine and runs as expected.
+
+### Why does Morpher only support Win64? Will it work on my platform?
+
+Morpher was developed on Win64 and lack of access to other platforms as well as continued testing on other platforms throughout development means that official support cannot be added.
+
+However, it should reasonably work on any, and if it doesn't, ask on Discord for a fix!
