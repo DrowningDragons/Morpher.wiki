@@ -1,8 +1,12 @@
 # Welcome to the Morpher wiki!
 
+***
+
 _**[Morpher on the Marketplace](TODO)**_
 
-_[Support Discord Server](https://discord.gg/rk3VRYv)_
+_**[Support Discord Server](https://discord.gg/rk3VRYv)**_
+
+***
 
 ## Frequently Asked Questions
 
