@@ -26,10 +26,6 @@ Breaking it down:
 
 Morpher 100% can be used with games that need to save and load data, but contains no code pertaining to this, because you would simply save the values yourself and apply them when you load the game. Easy!
 
-### Has Morpher been tested in packaged builds?
-
-Yes!
-
 ### Does Morpher work with attachments?
 
 If you want to attach your weapon to the character's hand, Morpher 100% supports this and requires no additional steps whatsoever.
@@ -41,3 +37,8 @@ TODO
 ### Does Morpher support Copy Pose from Mesh?
 
 TODO
+
+
+### Has Morpher been tested in packaged builds?
+
+Yes! Packages fine and runs as expected.
