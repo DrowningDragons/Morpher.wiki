@@ -40,7 +40,7 @@ Breaking it down:
 
 Morpher 100% can be used with games that need to save and load data, but contains no code pertaining to this, because you would simply save the values yourself and apply them when you load the game. Easy!
 
-### Does Morpher work with attachments?
+### Does Morpher work with Attachments?
 
 If you want to attach your weapon to the character's hand, Morpher 100% supports this and requires no additional steps whatsoever.
 
@@ -55,6 +55,10 @@ TODO
 ### Does Morpher work with montages?
 
 Yes! However, you need to enable TODO
+
+### Can I change Morphs during runtime?
+
+Yes! Both Morphs and MorphSets (TODO) can be changed during runtime. Read more here TODO
 
 ### Has Morpher been tested in packaged builds?
 
