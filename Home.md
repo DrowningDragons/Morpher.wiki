@@ -56,7 +56,7 @@ TODO
 
 ### Does Morpher work with montages?
 
-Yes! [Further reading here.](https://github.com/DrowningDragons/Morpher/wiki/Montage-Support)
+Yes! Read more [here](https://github.com/DrowningDragons/Morpher/wiki/Montage-Support)
 
 ### Can I use Morpher to Shapeshift?
 
