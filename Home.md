@@ -117,3 +117,4 @@ However, it should reasonably work on any, and if it doesn't, ask on Discord for
 Disclaimer: There may be unknown limitations too, they will be added if they come to light.
 
 * Morphing the legs breaks Control Rig FullBodyIK
+  * Solution: You can almost always achieve the desired result by morphing upper body instead
