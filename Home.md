@@ -114,6 +114,18 @@ Morpher was developed on Win64 and lack of access to other platforms as well as 
 
 However, it should reasonably work on any, and if it doesn't, ask on Discord for a fix!
 
+### Does Morpher have good performance?
+
+Morpher itself is exceptionally lightweight.
+
+The bulk of the cost of running Morpher is always from evaluating the Morphs themselves (where it calls `OnUpdateMorph`).
+
+It is possible to make morphs that are expensive, and the cost can become exponential when running multiple Morpher nodes, which more complex anim graph setups can require. The most expensive morph that ships with Morpher is `Morph_Posture` - its doing a LOT!
+
+Read here for optimization tips TODO
+
+Use `stat morpher` to see the cost by only adding the morph you want to test.
+
 ### Are there any Known Limitations?
 
 Disclaimer: There may be unknown limitations too, they will be added if they come to light.
