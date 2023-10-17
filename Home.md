@@ -46,6 +46,8 @@ Morpher 100% can be used with games that need to save and load data, but contain
 
 If you want to attach your weapon to the character's hand, Morpher 100% supports this and requires no additional steps whatsoever.
 
+When setting up Lyra, no changes were needed, attachments worked as expected.
+
 ### Does Morpher support Runtime Retargeting?
 
 TODO
