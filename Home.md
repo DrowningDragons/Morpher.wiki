@@ -62,11 +62,11 @@ When setting up Lyra, no changes were needed, attachments worked as expected.
 
 ### Does Morpher support Runtime Retargeting?
 
-TODO
+Yes! Provided Morpher is running on the source mesh's anim graph, the morphed pose will actually get retargeted for you!
 
 ### Does Morpher support Copy Pose from Mesh?
 
-TODO
+Yes! Provided Morpher is running on the source mesh's anim graph, the morphed pose will actually get copied for you!
 
 ### Does Morpher work with montages?
 
