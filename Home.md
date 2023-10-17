@@ -22,7 +22,15 @@ Morpher only modifies bones via Translation, Rotation, and Scale. It does not ap
 
 ### Why do I want to buy Morpher?
 
-If you're making an RPG Character Creator or if you want variation for your NPCs, or want to alter your characters via their bone transforms for any other reason, its easily the best solution. Its clean, its efficient, its minimal, its beautifully commented and documented and created with designers in mind.
+Morpher is great for many use cases, such as:
+* Adding variety to NPCs
+* Character customization
+* Characters changing over time, eg. starving, growing, ageing, getting overweight after eating too much
+* Shapeshifting, eg. Transforming into The Hulk
+
+If you want to alter your characters via their bone transforms for any reason, its easily the best solution. Its clean, its efficient, its minimal, its beautifully commented and documented and created with designers in mind.
+
+Morpher is designed to cover most if not every use-case, with full support for montages, runtime retargeting, copy pose from mesh, and so forth.
 
 ### Is Morpher easy to use?
 
