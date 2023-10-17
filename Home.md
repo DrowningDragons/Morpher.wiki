@@ -34,6 +34,12 @@ However, these base morphs are designed for UE5 Manny/Quinn. If your skeleton is
 
 Furthermore, while Morpher is a simple anim graph node, some more complex anim graph setups can have requirements that may be difficult to understand. Lyra is a good example of this because their locomotion poses. Read the TODO to learn more.
 
+### Will Morpher work with my Character?
+
+If its rigged to UE5 Manny or UE4 Mannequin then YES!
+
+If not, then almost definitely still a yes but come in the Discord and send a screenshot of your character's skeleton for more information.
+
 ### Does Morpher support Multiplayer?
 
 Morpher 100% can be used with a multiplayer game, but it contains no replication code whatsoever because that would be inappropriate. Animation, including morpher, is a reflection of the game world, so long as that game world is replicated then Morpher can simply represent that information.
