@@ -9,7 +9,8 @@
 * [Change Log](https://github.com/DrowningDragons/Morpher/wiki/Change-Log)
 * [Known Issues](https://github.com/DrowningDragons/Morpher/wiki/Known-Issues)
 
-## Getting Started
-_Setting up Morpher_
+## Setup
 
- * [Project Setup](https://github.com/DrowningDragons/Morpher/wiki/Project-Setup)
+## Using Morpher
+
+ * [Montage Support](https://github.com/DrowningDragons/Morpher/wiki/Montage-Support)
