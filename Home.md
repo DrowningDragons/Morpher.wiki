@@ -34,7 +34,7 @@ Morpher is designed to cover most if not every use-case, with full support for m
 
 ### Is Morpher easy to use?
 
-VERY easy!
+VERY easy! Usually; Morpher never becomes actually difficult to use. But there are some use-cases that can get a little bit involved. Head on over to the TODO section to see what a full setup actually requires from you.
 
 Setup is really simple in most cases and there are many base morphs for you to use already, and if they don't do exactly what you want, duplicating them and modifying should be a cinch. Most of the use-cases are already covered by the base morphs, so you can use them as templates to create your own!
 
