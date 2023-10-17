@@ -12,9 +12,9 @@ _**[Support Discord Server](https://discord.gg/rk3VRYv)**_
 
 ### What is Morpher?
 
-At it's core, Morpher is an animation pose. You can even think of it as applying an additive animation! Of course, Morpher is a lot more than that, the pose is generated procedurally rather than through an animation asset and is based on external data. It is a small and clean plugin despite it's inherently complex internal nature.
+Morpher's primary purpose is to morph a skeletal mesh into something else to achieve an interesting variety of NPCs to fill your world, to allow players to customize their characters, or anything you can think of!
 
-And of course, it's primary purpose is to morph a skeletal mesh into something else to achieve an interesting variety of NPCs to fill your world, to allow players to customize their characters.
+At it's core, Morpher is an animation pose. You can even think of it as applying an additive animation! Of course, Morpher is a lot more than that, the pose is generated procedurally rather than through an animation asset and is based on external data. It is a small and clean plugin despite it's inherently complex internal nature.
 
 ### What is Morpher Not?
 
