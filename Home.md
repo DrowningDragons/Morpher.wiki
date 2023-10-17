@@ -38,7 +38,7 @@ Furthermore, while Morpher is a simple anim graph node, some more complex anim g
 
 If its rigged to UE5 Manny or UE4 Mannequin then YES!
 
-If not, then almost definitely still a yes but come in the Discord and send a screenshot of your character's skeleton for more information.
+If not, then almost definitely still a yes but come in the Discord and send a screenshot of your character's skeleton for more information. Send a screenshot with a bone selected and the translation tool active and set to object space so we can see which axis the bone points along.
 
 If your character has different bone orientations (eg. not aiming along X axis, or different up axis to what Unreal uses), then at minimum you will likely want to change the axes used by the Morphs by duplicating and modifying them. But this is easy to do, and only takes a few quick tests in editor to adapt them.
 
