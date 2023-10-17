@@ -84,6 +84,10 @@ Or, open up the anim graph and provide an alpha value or a bool value to the TOD
 
 Yes! Both Morphs and MorphSets (TODO) can be changed during runtime. Read more here TODO
 
+### If I grab the Bone Transform, will it be the Morphed Transform?
+
+Yes! You will receive the morphed transform, which means any traces you do based on socket or bone location will be the morphed location!
+
 ### Has Morpher been tested in packaged builds?
 
 Yes! Prior to release, Morpher was packaged successfully in 5.1, 5.2, 5.3 without issues.
