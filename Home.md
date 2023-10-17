@@ -111,3 +111,9 @@ Yes! Packages fine and runs as expected.
 Morpher was developed on Win64 and lack of access to other platforms as well as continued testing on other platforms throughout development means that official support cannot be added.
 
 However, it should reasonably work on any, and if it doesn't, ask on Discord for a fix!
+
+### Are there any Known Limitations?
+
+Disclaimer: There may be unknown limitations too, they will be added if they come to light.
+
+* Morphing the legs breaks Control Rig FullBodyIK
