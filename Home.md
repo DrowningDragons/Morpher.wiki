@@ -20,6 +20,10 @@ And of course, it's primary purpose is to morph a skeletal mesh into something e
 
 Morpher only modifies bones via Translation, Rotation, and Scale. It does not apply any morph targets (aka blend shapes) or material parameters or textures. However, you can absolutely use the values you are passing to Morpher to drive these yourself! If you want to create The Hulk and have him hulk out, this is *exactly* how you would do it!
 
+### Why do I want to buy Morpher?
+
+If you're making an RPG Character Creator or if you want variation for your NPCs, or want to alter your characters via their bone transforms for any other reason, its easily the best solution. Its clean, its efficient, its minimal, its beautifully commented and documented and created with designers in mind.
+
 ### Is Morpher easy to use?
 
 VERY easy!
