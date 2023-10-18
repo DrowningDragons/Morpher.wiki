@@ -17,6 +17,7 @@
 _Read these before getting started_
  * [Morpher Class Types](https://github.com/DrowningDragons/Morpher/wiki/Morpher-Class-Types)
  * [Morpher Nodes](https://github.com/DrowningDragons/Morpher/wiki/Morpher-Nodes)
+ * [Hierarchy](https://github.com/DrowningDragons/Morpher/wiki/Hierarchy)
 
 ## Setup
 
