@@ -14,4 +14,5 @@
 ## Using Morpher
 
  * [Montage Support](https://github.com/DrowningDragons/Morpher/wiki/Montage-Support)
- * [Copy/Retarget Pose From Mesh](https://github.com/DrowningDragons/Morpher/wiki/Copy-Pose)
+ * [Copy or Retarget Pose From Mesh](https://github.com/DrowningDragons/Morpher/wiki/Copy-Pose)
+ * [Attachments](https://github.com/DrowningDragons/Morpher/wiki/Attachments)
