@@ -14,7 +14,7 @@
 * [Limitations](https://github.com/DrowningDragons/Morpher/wiki/Limitations)
 
 ## Read Me
-_Read These Before You Start_
+_Read these before getting started_
  * [Morpher Class Types](https://github.com/DrowningDragons/Morpher/wiki/Morpher-Class-Types)
  * [Morpher Nodes](https://github.com/DrowningDragons/Morpher/wiki/Morpher-Nodes)
 
