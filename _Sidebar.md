@@ -17,4 +17,4 @@
 ## Using Morpher
 
  * [Montage Support](https://github.com/DrowningDragons/Morpher/wiki/Montage-Support)
- * [Tips](https://github.com/DrowningDragons/Morpher/wiki/Tips)
+ * [Tips & Tricks](https://github.com/DrowningDragons/Morpher/wiki/Tips-&-Tricks)
