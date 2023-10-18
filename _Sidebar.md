@@ -8,6 +8,7 @@
 
 * [Change Log](https://github.com/DrowningDragons/Morpher/wiki/Change-Log)
 * [Known Issues](https://github.com/DrowningDragons/Morpher/wiki/Known-Issues)
+* [Limitations](https://github.com/DrowningDragons/Morpher/wiki/Limitations)
 
 ## Read Me
  * [Morpher Nodes](https://github.com/DrowningDragons/Morpher/wiki/Morpher-Nodes)
