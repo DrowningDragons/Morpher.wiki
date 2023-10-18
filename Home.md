@@ -8,6 +8,10 @@ _**[Support Discord Server](https://discord.gg/rk3VRYv)**_
 
 ***
 
+Please read the "Read Me" sections before you begin using Morpher!
+
+***
+
 ## Frequently Asked Questions
 
 ### What is Morpher?
