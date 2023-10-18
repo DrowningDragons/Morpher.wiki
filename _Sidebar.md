@@ -9,9 +9,11 @@
 * [Change Log](https://github.com/DrowningDragons/Morpher/wiki/Change-Log)
 * [Known Issues](https://github.com/DrowningDragons/Morpher/wiki/Known-Issues)
 
+## ReadMe
+ * [Morpher Nodes](https://github.com/DrowningDragons/Morpher/wiki/Morpher-Nodes)
+
 ## Setup
 
 ## Using Morpher
 
- * [Morpher Nodes](https://github.com/DrowningDragons/Morpher/wiki/Morpher-Nodes)
  * [Montage Support](https://github.com/DrowningDragons/Morpher/wiki/Montage-Support)
