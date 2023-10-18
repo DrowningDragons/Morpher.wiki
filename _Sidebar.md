@@ -12,7 +12,8 @@
 * [Known Issues](https://github.com/DrowningDragons/Morpher/wiki/Known-Issues)
 * [Limitations](https://github.com/DrowningDragons/Morpher/wiki/Limitations)
 
-## Read Me First
+## Read Me
+_Read These Before You Start_
  * [Morpher Class Types](https://github.com/DrowningDragons/Morpher/wiki/Morpher-Class-Types)
  * [Morpher Nodes](https://github.com/DrowningDragons/Morpher/wiki/Morpher-Nodes)
 
