@@ -16,7 +16,10 @@
 ## Setup
 
 ## Using Morpher
-
+ * [Creating Morphs](https://github.com/DrowningDragons/Morpher/wiki/Creating-Morphs)
  * [Montage Support](https://github.com/DrowningDragons/Morpher/wiki/Montage-Support)
+
+## Extra
+
  * [Tips & Tricks](https://github.com/DrowningDragons/Morpher/wiki/Tips-&-Tricks)
  * [Troubleshooting](https://github.com/DrowningDragons/Morpher/wiki/Troubleshooting)
