@@ -18,3 +18,4 @@
 
  * [Montage Support](https://github.com/DrowningDragons/Morpher/wiki/Montage-Support)
  * [Tips & Tricks](https://github.com/DrowningDragons/Morpher/wiki/Tips-&-Tricks)
+ * [Troubleshooting](https://github.com/DrowningDragons/Morpher/wiki/Troubleshooting)
