@@ -2,6 +2,10 @@
 
 _This will increase as common issues come to light_
 
+## Nothing is happening when I set a morph value
+
+An important step was likely missed. Ensure that you have assigned your animation blueprint which contains morpher nodes to your mesh.
+
 ## Morpher stops working after changing set
 
 Ensure your Morpher node(s) have `bCanChangeMorpherSetDuringRuntime` enabled
