@@ -6,6 +6,10 @@ Disclaimer: There may be unknown limitations too, they will be added if they com
 
 Solution: You can almost always achieve the desired result by morphing upper body instead
 
-## UE4 Mannequin's hands scale with the "arm length" morph
+## Morpher won't run on bones that aren't in the skeleton
 
-TODO
+If you have a separated head and body mesh, Morpher can not run on any bones that are not weighted against the mesh you do use.
+
+Solution 1: Use the mesh that has the weighting to each bone (usually the body instead of the head)
+
+Solution 2: Use an invisible dummy mesh that weights all bones then use `Copy Pose From Mesh` to transfer the morph to the meshes below it
