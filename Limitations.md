@@ -6,7 +6,9 @@ Disclaimer: There may be unknown limitations too, they will be added if they com
 
 Solution: You can almost always achieve the desired result by morphing upper body instead
 
-## Morpher won't run on bones that aren't in the skeleton
+## Morpher MIGHT not be able to run on bones that aren't in the skeleton
+
+TODO needs testing
 
 If you have a separated head and body mesh, Morpher can not run on any bones that are not weighted against the mesh you do use.
 
