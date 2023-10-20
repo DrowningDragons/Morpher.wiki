@@ -15,8 +15,14 @@ These functions may not be used:
 
 Despite the loss of value setting functions, you can achieve the same thing another way.
 
+### Anim Curve
+
 Of course, you can add curves to animations, which is the intended use-case a lot of the time.
 
-However, if you want to drive the morph values programmatically as you would with `Sync` updates, the way to do this is by using the `Modify Curve` node available to Animation Graphs.
+### Modify Curve
+
+If you want to drive the morph values programmatically as you would with `Sync` updates, the way to do this is by using the `Modify Curve` node available to Animation Graphs.
+
+**IMPORTANT** The curve MUST exist on the skeleton or it will not work.
 
 TODO
