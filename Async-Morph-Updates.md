@@ -1,5 +1,7 @@
 # Async Morph Updates
 
+_Async is in `EXPERIMENTAL` stage. Beginners beware._
+
 Using Async updates doesn't considerably limit Morpher's functionality, however it does considerably limit the ways you can achieve that functionality.
 
 ## Limitations
