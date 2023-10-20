@@ -18,6 +18,6 @@ Of course, you can add curves to animations, which is the intended use-case a lo
 
 However, if you want to drive the morph values programmatically as you would with `Sync` updates, the way to do this is by using the `Modify Curve` node available to Animation Graphs.
 
-You still lose the ability to change the curve a particular morph updates from during runtime, however you can simply have multiple morphs with different hard-set curve names instead.
+You still lose the ability to change the curve a particular morph updates from during runtime, however you can simply have multiple morphs with different curve names instead.
 
 TODO
