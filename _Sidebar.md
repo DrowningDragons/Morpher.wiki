@@ -27,6 +27,9 @@ _Read these before getting started_
  * [Changing Morph Sets](https://github.com/DrowningDragons/Morpher/wiki/Changing-Morph-Sets)
  * [Montage Support](https://github.com/DrowningDragons/Morpher/wiki/Montage-Support)
 
+## Advanced
+ * [Async](https://github.com/DrowningDragons/Morpher/wiki/Async-Morph-Updates)
+
 ## Extra
 
  * [Tips & Tricks](https://github.com/DrowningDragons/Morpher/wiki/Tips-&-Tricks)
