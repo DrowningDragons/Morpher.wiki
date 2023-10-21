@@ -2,6 +2,10 @@
 
 Disclaimer: There may be unknown limitations too, they will be added if they come to light.
 
+## Is Morpher compatible with every possible use-case?
+
+Definitely not. Sometimes highly complex anim graphs don't behave quite as you would hope. You would at least have to constrain morph values to sane numbers. There may even be cases where Morpher simply cannot handle the preceding setup.
+
 ## Morphing the legs breaks Control Rig FullBodyIK
 
 Solution: You can almost always achieve the desired result by morphing upper body instead
