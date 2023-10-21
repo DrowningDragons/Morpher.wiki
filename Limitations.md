@@ -14,7 +14,7 @@ Any of these may be required when using Morpher:
 * You may have to make concessions when developing your animation setup
 * It is possible that cases may exist where Morpher simply cannot handle the setup
 
-If you run into any such scenario, feel free to ask in the Discord server. However, please note that compatibility in all use-cases cannot reasonably be guaranteed.
+If you run into any such scenario, feel free to ask in the Discord server to discuss it.
 
 You may struggle to use additive montage slots? TODO
 
