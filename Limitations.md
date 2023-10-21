@@ -4,7 +4,7 @@ Disclaimer: There may be unknown limitations too, they will be added if they com
 
 ## Is Morpher compatible with every possible use-case?
 
-Definitely not. Sometimes highly complex anim graphs don't behave quite as you would hope. You would at least have to constrain morph values to sane numbers. There may even be cases where Morpher simply cannot handle the preceding setup.
+No. Sometimes highly complex anim graphs don't behave quite as you would hope. You would at least have to constrain morph values to sane numbers. There may even be cases where Morpher simply cannot handle the preceding setup, or you may have to make concessions.
 
 You may struggle to use additive montage slots? TODO
 
