@@ -18,7 +18,7 @@ If you run into any such scenario, feel free to ask in the Discord server to dis
 
 You may struggle to use additive montage slots? TODO
 
-## Morpher may not blend well
+## Multiple Morpher Nodes may not blend together well
 
 TODO test - als ragdoll may simply have translation
 
