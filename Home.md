@@ -106,6 +106,14 @@ Yes! Prior to release, Morpher was packaged successfully in 5.1, 5.2, 5.3 withou
 
 Yes! Morpher specifically used Lyra as a testing ground to ensure it works in an actual game environment with multiplayer, weapon attachments, etc.
 
+### Does Morpher work with ALS?
+
+Yes! Morpher was tested with ALS-Community without issues. Just insert Morpher right before the HandIK and FootIK nodes near the end of the graph so that they are applied after the Morph for your attachments to work properly.
+
+Ragdoll will blend away Morpher with the way it is setup, so move Morpher as well as the HandIK and FootIK nodes so they are applied after Ragdoll's Blend by bool node.
+
+However with the arm length morph applied at a high value when entering/leaving ragdoll the arms extend unnaturally; it is probable that this issue exists in ALS and the extended arms simply amplify it enough to make it noticeable.
+
 Yes! Packages fine and runs as expected.
 
 ### Why does Morpher only support Win64? Will it work on my platform?
