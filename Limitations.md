@@ -4,25 +4,11 @@ Disclaimer: There may be unknown limitations too, they will be added if they com
 
 ## Is Morpher compatible with every possible use-case?
 
-This can never reasonably be guaranteed. If you run into any such use-case, feel free to discuss it in the Discord server.
-
-You may struggle to use additive montage slots? TODO
-
-## Multiple Morpher Nodes may not blend together well
-
-TODO test - als ragdoll may simply have translation
-
-Take ALS for example, the ragdoll node overrides Morpher, but connecting it after the `Blend Poses by bool` means the IK is applied before Morpher and the left hand no longer plants on the rifle.
-
-So if we try to add a Morpher before both the Ragdoll State and the HandIK, it will need to blend as these transitions. This often results in over-morphing and isn't supported.
-
-Instead the anim graph is adjusted in this case, so that the Hand IK itself simply applies after the Ragdoll, which isn't an issue to begin with.
-
-Therefore, designing your anim graphs effectively and with Morpher in mind, may in some cases be required.
+Probably! However, this can never reasonably be guaranteed. If you run into any such use-case, feel free to discuss it in the Discord server.
 
 ## Morphing the legs breaks Control Rig FullBodyIK
 
-Solution: You can almost always achieve the desired result by morphing upper body instead
+Mostly a non-issue, just something to be aware of. You can usually achieve the desired result by morphing upper body instead.
 
 ## Morpher MIGHT not be able to run on bones that aren't in the skeleton
 
