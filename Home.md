@@ -23,10 +23,10 @@ Morpher only modifies bones via Translation, Rotation, and Scale. It does not ap
 ### Why do I want to buy Morpher?
 
 Morpher is great for many use cases, such as:
-* Adding variety to NPCs
 * Character customization
 * Driving character deformation with animations (eg. Squash/Stretch, enlarging a hand or weapon during an attack)
 * Characters changing over time, eg. starving, growing, ageing, getting overweight after eating too much
+* Adding variety to NPCs
 * Shapeshifting, eg. transforming into The Hulk
 
 If you want to alter your characters via their bone transforms for any reason, its easily the best solution. Its clean, its efficient, its minimal, its beautifully commented and documented and created with designers in mind.
