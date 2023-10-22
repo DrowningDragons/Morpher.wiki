@@ -18,6 +18,18 @@ If you run into any such scenario, feel free to ask in the Discord server to dis
 
 You may struggle to use additive montage slots? TODO
 
+## Morpher may not blend well
+
+TODO test - als ragdoll may simply have translation
+
+Take ALS for example, the ragdoll node overrides Morpher, but connecting it after the `Blend Poses by bool` means the IK is applied before Morpher and the left hand no longer plants on the rifle.
+
+So if we try to add a Morpher before both the Ragdoll State and the HandIK, it will need to blend as these transitions. This often results in over-morphing and isn't supported.
+
+Instead the anim graph is adjusted in this case, so that the Hand IK itself simply applies after the Ragdoll, which isn't an issue to begin with.
+
+Therefore, designing your anim graphs effectively and with Morpher in mind, may in some cases be required.
+
 ## Morphing the legs breaks Control Rig FullBodyIK
 
 Solution: You can almost always achieve the desired result by morphing upper body instead
