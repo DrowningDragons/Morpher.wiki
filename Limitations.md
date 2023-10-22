@@ -6,9 +6,11 @@ Disclaimer: There may be unknown limitations too, they will be added if they com
 
 Probably! However, this can never reasonably be guaranteed. If you run into any such use-case, feel free to discuss it in the Discord server.
 
-## Morphing the legs breaks Control Rig FullBodyIK
+## Morphing the legs breaks some IK Solutions
 
-Mostly a non-issue, just something to be aware of. You can usually achieve the desired result by morphing upper body instead.
+This was first noticed with the Third Person Template's Control Rig used for Foot IK, which uses Full Body IK. It is also present when using the Foot Placement node combined with LegIK.
+
+Mostly a non-issue, just something to be aware of. You can usually achieve the desired result by morphing upper body instead. It may be possible to create a control rig that doesn't have this issue, but it hasn't been tested.
 
 ## Morpher MIGHT not be able to run on bones that aren't in the skeleton
 
