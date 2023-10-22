@@ -1,0 +1,11 @@
+# Morpher Copy IK Node
+
+This node cannot exist within the same conversion space as Morpher, nor can any node that modifies component space transforms prior to the application of Morpher, because Morpher requires pre-modified pose data.
+
+If you want to do:
+
+`LocalToComponent`➜`CopyIK`➜`Morpher`
+
+Then you actually need to do:
+
+`LocalToComponent`➜`CopyIK`➜`ComponentToLocal`➜`LocalToComponent`➜`Morpher`
