@@ -1,5 +1,7 @@
 # Async Morph Updates
 
+TODO DEVNOTE there is a comment linking to this page in anim graph
+
 _Async is in `EXPERIMENTAL` stage. Beginners beware._
 
 Using Async updates doesn't considerably limit Morpher's functionality, however it does considerably limit the ways you can achieve that functionality.
