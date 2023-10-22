@@ -4,9 +4,9 @@
 
 ***
 
-_**[Morpher on the Marketplace](TODO)**_
+**[Morpher on the Marketplace](TODO)**
 
-_**[Support Discord Server](https://discord.gg/rk3VRYv)**_
+**[Support Discord Server](https://discord.gg/rk3VRYv)**
 
 ***
 
