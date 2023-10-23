@@ -26,7 +26,6 @@ _Read these before getting started_
 ## Using Morpher
  * [Creating Morphs](https://github.com/DrowningDragons/Morpher/wiki/Creating-Morphs)
  * [Changing Morph Sets](https://github.com/DrowningDragons/Morpher/wiki/Changing-Morph-Sets)
- * [Montage Support](https://github.com/DrowningDragons/Morpher/wiki/Montage-Support)
 
 ## Performance
  * [Async](https://github.com/DrowningDragons/Morpher/wiki/Async-Morph-Updates)
