@@ -1,7 +1,5 @@
 ![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/MorpherLogo.png)
 
-***
-
 **[Morpher on the Marketplace](TODO)**
 
 **[Support Discord Server](https://discord.gg/rk3VRYv)**
