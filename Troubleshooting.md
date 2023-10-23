@@ -1,4 +1,4 @@
-# Troubleshooting Morpher
+![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/MorpherLogo.png)
 
 _This will increase as common issues come to light_
 
