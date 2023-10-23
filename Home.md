@@ -20,7 +20,7 @@ It is a small and clean plugin despite it's inherently complex internal nature.
 
 ### What is Morpher Not?
 
-Morpher only modifies bones via Translation, Rotation, and Scale. It does not apply any morph targets (aka blend shapes) or material parameters or textures. However, you can absolutely use the values you are passing to Morpher to drive these yourself! If you want to create The Hulk and have him hulk out, this is *exactly* how you would do it!
+Morpher only modifies bones via Translation, Rotation, and Scale. It does not apply any morph targets or material parameters or textures. However, you can absolutely use the values you are passing to Morpher to drive these yourself! If you want to create The Hulk and have him hulk out, this is *exactly* how you would do it!
 
 ### Why do I want to buy Morpher?
 
