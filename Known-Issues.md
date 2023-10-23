@@ -1,4 +1,4 @@
-# Known Issues with Morpher
+![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/MorpherLogo.png)
 
 ## IK Retargeter fails to adequately retarget modifications to pelvis bone
 
