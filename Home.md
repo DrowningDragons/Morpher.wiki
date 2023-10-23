@@ -31,7 +31,7 @@ Morpher is great for many use cases, such as:
 * Adding variety to NPCs
 * Shapeshifting, eg. transforming into The Hulk
 
-If you want to alter your characters via their bone transforms for any reason, its easily the best solution. Its clean, its efficient, its minimal, its beautifully commented and documented and created with designers in mind.
+If you want to alter your skeletal meshes via their bone transforms, its easily the best solution. Its clean, its efficient, its minimal, its beautifully commented and documented and created with designers in mind.
 
 Morpher is designed to cover most if not every use-case, with full support for montages, runtime retargeting, copy pose from mesh, and so forth.
 
