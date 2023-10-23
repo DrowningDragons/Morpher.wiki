@@ -1,4 +1,4 @@
-# Morpher Tips & Tricks
+![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/MorpherLogo.png)
 
 ## Values are not clamped
 
