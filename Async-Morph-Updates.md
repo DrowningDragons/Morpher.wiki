@@ -1,4 +1,4 @@
-# Async Morph Updates
+![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/MorpherLogo.png)
 
 TODO DEVNOTE there is a comment linking to this page in anim graph
 
