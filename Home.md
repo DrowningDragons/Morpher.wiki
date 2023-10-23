@@ -1,5 +1,3 @@
-# Welcome to the Morpher wiki!
-
 ![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/MorpherLogo.png)
 
 ***
