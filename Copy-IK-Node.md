@@ -1,4 +1,4 @@
-# Morpher Copy IK Node
+![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/MorpherLogo.png)
 
 This node cannot exist within the same conversion space as Morpher, nor can any node that modifies component space transforms prior to the application of Morpher, because Morpher requires pre-modified pose data.
 
