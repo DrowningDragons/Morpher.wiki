@@ -2,7 +2,7 @@
 ***
 
 * [Morpher on the Marketplace](TODO)
-* [Tutorial](TODO)
+* [Tutorial Video](TODO)
 * [Support Discord Server](https://discord.gg/rk3VRYv)
 * [Change Log](https://github.com/DrowningDragons/Morpher/wiki/Change-Log)
 
