@@ -4,7 +4,6 @@
 * [Morpher on the Marketplace](TODO)
 * [Tutorial Video](TODO)
 * [Support Discord Server](https://discord.gg/rk3VRYv)
-* [Change Log](https://github.com/DrowningDragons/Morpher/wiki/Change-Log)
 
 ***
 
@@ -13,6 +12,7 @@
 * [Frequently Asked Questions](https://github.com/DrowningDragons/Morpher/wiki)
 * [Known Issues](https://github.com/DrowningDragons/Morpher/wiki/Known-Issues)
 * [Limitations](https://github.com/DrowningDragons/Morpher/wiki/Limitations)
+* [Change Log](https://github.com/DrowningDragons/Morpher/wiki/Change-Log)
 
 ## Read Me
 _Read these before getting started_
