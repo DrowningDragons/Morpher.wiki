@@ -22,16 +22,8 @@ _Read these before getting started_
  * [Copy IK](https://github.com/DrowningDragons/Morpher/wiki/Copy-IK-Node)
 
 ## Setup
-_Setup varies greatly depending on your project's needs_
+_Setup varies greatly depending on your project's needs. The video covers everything._
 * [Watch the Tutorial Video](TODO)
-
-## Using Morpher
- * [Creating Morphs](https://github.com/DrowningDragons/Morpher/wiki/Creating-Morphs)
- * [Changing Morph Sets](https://github.com/DrowningDragons/Morpher/wiki/Changing-Morph-Sets)
-
-## Performance
- * [Async](https://github.com/DrowningDragons/Morpher/wiki/Async-Morph-Updates)
- * [Optimization](https://github.com/DrowningDragons/Morpher/wiki/Optimization)
 
 ## Extra
 
