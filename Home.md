@@ -93,7 +93,7 @@ Or, open up the anim graph and provide an alpha value or a bool value on the Mor
 
 Yes! MorpherSets contain all of the available Morphs and MorpherSets can be changed during runtime. See the [Tutorial](https://youtu.be/sY7dgdVgQWM?t=1036) for more information. 
 
-### If I use `USkeletalMeshComponent->GetSocketTransform()`, will it be the Morphed Transform?
+### If I "Get Socket Transform" from a Skeletal Mesh Component, will it be the Morphed Transform?
 
 Yes! You will receive the morphed transform, which means any traces you do based on socket or bone location will be the morphed location!
 
