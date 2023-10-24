@@ -16,4 +16,4 @@ The Arm Length Morph was tested with Full Body IK for climbing ladders without a
 
 ## Runtime Retargeter can't retarget pelvis scale properly
 
-It is likely Epic never foresaw a scenario where this would need to be scaled and thus never tested nor resolved it. However, the inability to morph the pelvis shouldn't reasonably impact a game in a meaningful way.
+It is likely Epic never foresaw a scenario where this would need to be scaled and thus never tested nor resolved it. However, the inability to scale the pelvis shouldn't reasonably impact a game in a meaningful way.
