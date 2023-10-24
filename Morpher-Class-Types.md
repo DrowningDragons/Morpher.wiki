@@ -6,8 +6,4 @@
 
 ## Morpher Interface
 
-## Morpher Anim Node
-
-## Morpher Copy IK Bones Node
-
 TODO
