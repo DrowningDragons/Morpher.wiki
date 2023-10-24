@@ -22,6 +22,8 @@ _Read these before getting started_
  * [Copy IK](https://github.com/DrowningDragons/Morpher/wiki/Copy-IK-Node)
 
 ## Setup
+_Setup varies greatly depending on your project's needs_
+* [Watch the Tutorial Video](TODO)
 
 ## Using Morpher
  * [Creating Morphs](https://github.com/DrowningDragons/Morpher/wiki/Creating-Morphs)
