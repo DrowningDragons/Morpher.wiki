@@ -18,8 +18,8 @@
 _Read these before getting started_
  * [Morpher Class Types](https://github.com/DrowningDragons/Morpher/wiki/Morpher-Class-Types)
  * [Hierarchy](https://github.com/DrowningDragons/Morpher/wiki/Hierarchy)
- * [Morpher Nodes](https://github.com/DrowningDragons/Morpher/wiki/Morpher-Nodes)
- * [Copy IK](https://github.com/DrowningDragons/Morpher/wiki/Copy-IK-Node)
+ * [Morpher Anim Node](https://github.com/DrowningDragons/Morpher/wiki/Morpher-Node)
+ * [Morpher Copy IK Anim Node](https://github.com/DrowningDragons/Morpher/wiki/Copy-IK-Node)
 
 ## Setup
 _Setup varies greatly depending on your project's needs. The video covers everything._
