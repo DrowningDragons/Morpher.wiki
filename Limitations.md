@@ -13,5 +13,3 @@ This was first noticed with the Third Person Template's Control Rig used for Foo
 Mostly a non-issue, just something to be aware of. You can usually achieve the desired result by morphing upper body instead. It may be possible to create a control rig that doesn't have this issue, but it hasn't been tested.
 
 The Arm Length Morph was tested with Full Body IK for climbing ladders without any issue, thus it is specific to the lower body.
-
-## Morpher MIGHT not be able to run on bones that aren't in the skeleton
