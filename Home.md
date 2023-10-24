@@ -71,7 +71,7 @@ When setting up Lyra, no changes were needed, attachments worked as expected.
 
 Yes! Provided Morpher is running on the source mesh's anim graph, the morphed pose will actually get retargeted for you!
 
-The only limitation is the scaling of the pelvis bone. It is likely Epic never foresaw a scenario where this would need to be scaled and thus never tested nor resolved it. However, the inability to morph the pelvis shouldn't reasonably impact a game in a meaningful way.
+The only limitation is the scaling of the pelvis bone. It is likely Epic never foresaw a scenario where this would need to be scaled and thus never tested nor resolved it. However, the inability to scale the pelvis shouldn't reasonably impact a game in a meaningful way.
 
 ### Does Morpher support Copy Pose from Mesh?
 
