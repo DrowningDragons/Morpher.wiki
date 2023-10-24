@@ -20,7 +20,6 @@ _Read these before getting started_
  * [Hierarchy](https://github.com/DrowningDragons/Morpher/wiki/Hierarchy)
  * [Morpher Nodes](https://github.com/DrowningDragons/Morpher/wiki/Morpher-Nodes)
  * [Copy IK](https://github.com/DrowningDragons/Morpher/wiki/Copy-IK-Node)
- * [Understanding Morpher](https://github.com/DrowningDragons/Morpher/wiki/Understanding-Morpher)
 
 ## Setup
 
