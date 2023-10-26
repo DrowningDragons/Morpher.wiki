@@ -4,6 +4,8 @@ _Requires Morpher version 1.1.0 or higher_
 
 ![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/PostProcessBP_Goblin.gif)
 
+![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/PostProcessBP_Goblin_Sequence.gif)
+
 Morpher can update Morphs in the editor, provided their `UpdateMode` is not set to `EMorpherMorphUpdateMode::Value`.
 
 However, additional setup is required.
@@ -20,4 +22,4 @@ When adding the Morpher node to this graph, you absolutely must ensure the `Edit
 
 ![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/PostProcessBP.png)
 
-It is also valid to add a `MorpherInterface` to your actual Animation Blueprint, however be aware that this will not exist during animation previews. It may be adequate for Sequencer (currently untested). Be sure to set the `EditorUpdateMode` to `Enabled` for this use-case.
+It is also valid to add a `MorpherInterface` to your actual Animation Blueprint, however be aware that this will not exist during animation previews. It may be adequate for Sequencer. Be sure to set the `EditorUpdateMode` to `Enabled` for this use-case.
