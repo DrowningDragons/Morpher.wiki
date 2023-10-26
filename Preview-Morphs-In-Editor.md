@@ -2,6 +2,8 @@
 
 _Requires Morpher version 1.1.0 or higher_
 
+![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/PostProcessBP_Goblin.gif)
+
 Morpher can update Morphs in the editor, provided their `UpdateMode` is not set to `EMorpherMorphUpdateMode::Value`.
 
 However, additional setup is required.
