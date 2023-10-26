@@ -1,7 +1,5 @@
 ![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/MorpherLogo.png)
 
-_Requires Morpher version 1.1.0 or higher_
-
 ![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/PostProcessBP_Goblin.gif)
 
 ![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/PostProcessBP_Goblin_Sequence.gif)
