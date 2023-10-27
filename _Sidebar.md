@@ -2,7 +2,7 @@
 ***
 
 * [Morpher on the Marketplace](TODO)
-* [Tutorial Video](TODO)
+* [Tutorial Video](https://youtu.be/sY7dgdVgQWM)
 * [Support Discord Server](https://discord.gg/rk3VRYv)
 
 ***
@@ -23,7 +23,7 @@ _Read these before getting started_
 
 ## Setup
 _Setup varies greatly depending on your project's needs. The video covers everything._
-* [Watch the Tutorial Video](TODO)
+* [Watch the Tutorial Video](https://youtu.be/sY7dgdVgQWM)
 
 ## Guides
  * [Preview Morphs in Editor](https://github.com/DrowningDragons/Morpher/wiki/Preview-Morphs-In-Editor)
