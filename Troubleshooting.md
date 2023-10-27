@@ -20,4 +20,4 @@ You can enable this on each individual Morph `ExecuteMorphWithZeroValue`
 
 Actually, this isn't an issue with Morpher specifically, the change to the pelvis dimensions exponentially increases the difference in pose resulting in this issue. As such, there is nothing for Morpher to fix.
 
-Solution: Inertialization or Dead Blending (5.3+) blending handles this significantly better! Its actually cheaper than Standard Blend, too.
+Solution: Inertialization blending handles this significantly better! Its actually cheaper than Standard Blend, too.
