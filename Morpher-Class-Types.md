@@ -12,4 +12,4 @@ A Morph is either a Blueprint or C++ class that overrides `OnUpdateMorph()` to d
 
 ## Morpher Interface
 
-Exists for the sole reason of returning the Morpher Set.
+Exists for the sole purpose of returning the Morpher Set.
