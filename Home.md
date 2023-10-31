@@ -130,3 +130,10 @@ It is possible to make morphs that are expensive. The most expensive morph that 
 [Watch the tutorial from here for optimization tips](https://youtu.be/sY7dgdVgQWM?t=1346)
 
 Use `stat morpher` to see the cost by only adding the morph you want to test. Morphs don't evaluate with 0 value by default, so apply some of the Morph when testing.
+
+### How does Morpher handle Physics Assets?
+
+Physics Assets translate and scale along with the bones. Example:
+
+![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/PhysicsAsset_01.png)
+![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/PhysicsAsset_02.png)
