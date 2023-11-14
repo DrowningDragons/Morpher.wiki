@@ -1,7 +1,7 @@
 ![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/MorpherLogo.png)
 
 ### 1.0.3
-* Added additional validity checks
+* Added additional validity check
 
 ### 1.0.2
 * Added missing bone validity check
