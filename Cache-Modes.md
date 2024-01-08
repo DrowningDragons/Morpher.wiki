@@ -26,3 +26,7 @@ To determine the conditions for updating the cache, use one of the available acc
 * `Get Morpher Owner Actor`
 
 From here you should be able to determine based on the actor's state whether the Morphs need to update or not (which will be heavily dependent on the needs of your own project and based on arbitrary logic specific to your project).
+
+# Limitations
+
+Caching with Asynchronous updates is largely untested and remains experimental. This may affect `CacheConditional` in particular.
