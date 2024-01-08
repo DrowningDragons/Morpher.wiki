@@ -27,6 +27,7 @@ _Setup varies greatly depending on your project's needs. The video covers everyt
 
 ## Guides
  * [Preview Morphs in Editor](https://github.com/DrowningDragons/Morpher/wiki/Preview-Morphs-In-Editor)
+ * [Cache Modes](https://github.com/DrowningDragons/Morpher/wiki/Cache-Modes)
 
 ## Extra
 
