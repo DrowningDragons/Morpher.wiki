@@ -2,7 +2,7 @@
 
 ### 1.1.0
 
-* Added caching for drastic performance gains for any Morphs that don't need to run their logic each frame, [read here to learn how to use it](todo). See `UMorpherMorph::CacheMode`
+* Added caching for drastic performance gains for any Morphs that don't need to run their logic each frame, [read here to learn how to use it](https://github.com/DrowningDragons/Morpher/wiki/Cache-Modes). See `UMorpherMorph::CacheMode`
 * Added Blueprint-Exposed helper functions to access Actor/Pawn/Character specific information during runtime to assist Morph logic
 * Added `UE_INLINE_GENERATED_CPP_BY_NAME` compiler optimization to all relevant .cpp
 
