@@ -12,9 +12,9 @@ Example 2: The player's hand scales up during an attack animation. Setting `Cach
 
 # Cache Modes
 
-* Disabled - Does not use any caching, Morph logic will run every update
-* CacheOnce - Caches a single time only, and only when the Morph value is not 0.0 (Morphs with CacheOnce and a value of 0.0 are redundant and should probably not be a part of the MorphSet)
-* CacheConditional - Advanced usage to cache based on runtime parameters
+* `Disabled` - Does not use any caching, Morph logic will run every update
+* `CacheOnce` - Caches a single time only, and only when the Morph value is not 0.0 (Morphs with `CacheOnce` and a value of 0.0 are redundant and should probably not be a part of the MorphSet)
+* `CacheConditional` - Advanced usage to cache based on runtime parameters
 
 # Cache Conditional (Advanced)
 
