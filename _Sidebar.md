@@ -31,5 +31,4 @@ _Setup varies greatly depending on your project's needs. The video covers everyt
  * [Preview Morphs in Editor](https://github.com/DrowningDragons/Morpher/wiki/Preview-Morphs-In-Editor)
 
 ## Extra
- * [Tips & Tricks](https://github.com/DrowningDragons/Morpher/wiki/Tips-&-Tricks)
  * [Troubleshooting](https://github.com/DrowningDragons/Morpher/wiki/Troubleshooting)
