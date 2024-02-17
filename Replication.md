@@ -2,7 +2,7 @@
 
 _Requires Morpher version 2.0.0 or higher_ 
 
-***Replication in Morpher 2.0.0 is experimental, please report outcomes via Discord***
+***Replication in Morpher 2.0.0 is experimental, please report outcomes via [Discord](https://discord.gg/rk3VRYv)***
 
 # Foreword
 Morpher's replication techniques are extremely efficient and performant, significant development time and expertise went into creating the functionality. This maintains Morpher's high standard and also allows for scenarios where significant amounts of data are sent in short periods of time.
@@ -30,7 +30,9 @@ You won't need replication if:
 * Animations are driving MorphValues via Curves (the playing of the animation would have been replicated already)
 * It is changed via a GameplayAbility or GameplayCue, etc. (these systems are already replicated)
 
-# README: RPCs
+# RPCs
+_README: This is extremely important_
+
 MorphValues that are changed locally can be automatically sent to the server via RPC, however please note that this requires possession from a PlayerController. Please plan accordingly; anything changing MorphValue locally must have a PlayerController possessing the calling actor so that there is a valid net connection. The output log will display a warning if you violate this rule, so if something isn't working, look for it.
 
 By default the included Morpher Replication Systems automatically send any changes to `MorphValue` using unreliable RPC. If you change this to reliable RPC then you can guarantee the information reaches the server (and therefore replicates to simulated proxies).
