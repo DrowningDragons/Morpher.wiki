@@ -14,7 +14,8 @@ Morpher's replication uses a `uint8` to identify the specific Morph, the `UMorph
 # Limitations
 * Morph Values must be clamped to `UMorpherSet::MaxMorphValue`. This is required for float compression. Disabling `UMorpherSet::bClampMorphValue` will have erroneous results and fail `ensure`.
   * `UMorpherSet::MaxMorphValue` does not want to be set to a higher value if you can help it because it will reduce compression accuracy.
-* Because `uint8` is used, no more than 255 morphs can be replicated (without modifying Morpher to accept a `uint16` or `uint32`)
+* Because `uint8` is used, no more than 255 morphs can be replicated (without modifying Morpher to accept a `uint16` or `uint32`).
+* Because Morphs are replicated via a `uint8` index into an array, changing `UMorpherSet*` during runtime may be erroneous and you will need to handle this manually.
 
 # Do I need to add Morpher's Replication?
 
