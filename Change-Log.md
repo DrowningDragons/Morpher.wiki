@@ -1,7 +1,9 @@
 ![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/MorpherLogo.png)
 
 ### 2.0.0
-_Replication Update - [Read the guide here for instructions](https://github.com/DrowningDragons/Morpher/wiki/Replication)_
+_Replication - [Read the guide here for instructions](https://github.com/DrowningDragons/Morpher/wiki/Replication)_
+
+_Curve Handler - [Read the information here](https://github.com/DrowningDragons/Morpher/wiki/Curve-Handler)_
 
 This version has quality of life changes, but primarily it is an update that adds efficient and thorough replication to Morpher.
 
