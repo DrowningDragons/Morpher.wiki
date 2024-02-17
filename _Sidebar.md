@@ -8,7 +8,6 @@
 ***
 
 ## Morpher
-
 * [Frequently Asked Questions](https://github.com/DrowningDragons/Morpher/wiki)
 * [Known Issues](https://github.com/DrowningDragons/Morpher/wiki/Known-Issues)
 * [Limitations](https://github.com/DrowningDragons/Morpher/wiki/Limitations)
@@ -26,10 +25,11 @@ _Setup varies greatly depending on your project's needs. The video covers everyt
 * [Watch the Tutorial Video](https://youtu.be/sY7dgdVgQWM)
 
 ## Guides
- * [Preview Morphs in Editor](https://github.com/DrowningDragons/Morpher/wiki/Preview-Morphs-In-Editor)
+ * [Curve Handler](https://github.com/DrowningDragons/Morpher/wiki/Curve-Handler)
+ * [Replication](https://github.com/DrowningDragons/Morpher/wiki/Replication)
  * [Cache Modes](https://github.com/DrowningDragons/Morpher/wiki/Cache-Modes)
+ * [Preview Morphs in Editor](https://github.com/DrowningDragons/Morpher/wiki/Preview-Morphs-In-Editor)
 
 ## Extra
-
  * [Tips & Tricks](https://github.com/DrowningDragons/Morpher/wiki/Tips-&-Tricks)
  * [Troubleshooting](https://github.com/DrowningDragons/Morpher/wiki/Troubleshooting)
