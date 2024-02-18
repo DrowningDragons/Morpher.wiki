@@ -34,7 +34,7 @@ You won't need replication if:
 # RPCs
 _README: This is extremely important_
 
-MorphValues that are changed locally can be automatically sent to the server via RPC, however please note that this requires possession from a PlayerController. Please plan accordingly; anything changing MorphValue locally must have a PlayerController possessing the calling actor so that there is a valid net connection. The output log will display a warning if you violate this rule, so if something isn't working, look for it.
+MorphValues that are changed locally can be automatically sent to the server via RPC, however please note that this requires an `APlayerController` in the owner chain, usually resulting from `APawn` possession. Please plan accordingly; anything changing `MorphValue` locally must have an `APlayerController` possessing the calling actor so that there is a valid net connection. The output log will display a warning if you violate this rule, so if something isn't working, look for it.
 
 By default the included Morpher Replication Systems automatically send any changes to `MorphValue` using unreliable RPC. If you change this to reliable RPC then you can guarantee the information reaches the server (and therefore replicates to simulated proxies).
 
