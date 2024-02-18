@@ -62,6 +62,7 @@ Make sure to check the settings and read the tooltips, they are not covered here
 Using these included actors avoids the 4 byte identifier + 1 byte footer that is used to identify which `UActorComponent` is replicating.
 
 The following actors are included: `AMorpherReplicatedActor`, `AMorpherReplicatedPawn`, `AMorpherReplicatedCharacter`
+
 And curve-based versions of the same classes: `AMorpherCurveReplicatedActor`, `AMorpherCurveReplicatedPawn`, `AMorpherCurveReplicatedCharacter`
 
 ## Option C: Custom Actors (C++)
