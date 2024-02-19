@@ -3,6 +3,7 @@
 
 * [Morpher on the Marketplace](https://www.unrealengine.com/marketplace/en-US/product/morpher)
 * [Tutorial Video](https://youtu.be/sY7dgdVgQWM)
+* [Tutorial Video V2](https://youtu.be/i3nWQ3kEZis)
 * [Support Discord Server](https://discord.gg/rk3VRYv)
 
 ***
