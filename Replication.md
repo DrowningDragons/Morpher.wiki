@@ -11,6 +11,8 @@ If you require replication, you must follow this guide, Morpher does not replica
 
 Morpher's replication uses a `uint8` to identify the specific Morph, the `UMorpherMorph*` or class is not replicated due to the high cost.
 
+You should also watch the [Tutorial Video V2](https://youtu.be/i3nWQ3kEZis) which discusses Morpher's replication.
+
 # Limitations
 * Morph Values must be clamped to `UMorpherSet::MaxMorphValue`. This is required for float compression. Disabling `UMorpherSet::bClampMorphValue` will have erroneous results and fail `ensure`.
   * `UMorpherSet::MaxMorphValue` does not want to be set to a higher value if you can help it because it will reduce compression accuracy.
