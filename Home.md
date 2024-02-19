@@ -53,11 +53,11 @@ If your character has different bone orientations (eg. not aiming along X axis, 
 
 ### Does Morpher support Multiplayer?
 
-Morpher 100% can be used with a multiplayer game, but it contains no replication code whatsoever because that would be inappropriate. Animation, including morpher, is a reflection of the game world, so long as that game world is replicated then Morpher can simply represent that information.
+Morpher has [complete replication support](https://github.com/DrowningDragons/Morpher/wiki/Replication) as of version 2.0.0. Because most multiplayer games don't actually need Morpher to replicate anything, and every project's replication needs are different, replication is in an opt-in basis with settings and functions to achieve your desired result.
 
-Breaking it down:
-* If a character changes shape when attacking, then that attack ability should be replicated and Morpher should change based on the replicated attack data
-* If players in an online multiplayer game want to replicate their character customization, then that's exactly what you should do, replicate the customization and let Morpher update from it.
+Morpher's replication is exceptionally fast and efficient using `FFastArraySerializer` for delta replication. It has user-settable float compression (compress to byte, short, long). It can automate the sending of RPCs with user-settings to customize the behaviour. In many cases it is as simple as dropping a component on your character.
+
+In most cases, animation - which includes morpher - is a reflection of the game world, so long as that game world is replicated then Morpher can simply represent that information without any further replication required.
 
 ### Does Morpher support Saving & Loading
 
