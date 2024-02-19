@@ -22,7 +22,7 @@ _Note: Replication in Morpher is opt-in and requires specific steps to enable it
 	* `OnMorpherSetDeinitialized`
 	* `OnMorpherSetMarkedForDestroy`
 * Added event delegates for `UMorpherMorph` that you can bind to
-	* `OnMorpherSetMorphValueChanged`
+	* `OnMorpherValueChanged`
 * Added `UMorpherSet::MaxMorphValue` and `bClampMorphValue` to clamp morph values, this is required for networked float compression
 * `uint8` indices assigned to each `UMorpherMorph` on initialization that can be used to access or reference morphs
 * Added index-based getters and setters to `UMorpherMorph` (eg. `SetMorpherValueByIndex`)
