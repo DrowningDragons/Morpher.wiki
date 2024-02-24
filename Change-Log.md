@@ -1,5 +1,8 @@
 ![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/MorpherLogo.png)
 
+### 2.0.1
+* Replaced incorrect `INDEX_NONE` checks with `UINT8_MAX` checks
+
 ### 2.0.0
 _Replication - [Read the guide here for instructions](https://github.com/DrowningDragons/Morpher/wiki/Replication)_
 
