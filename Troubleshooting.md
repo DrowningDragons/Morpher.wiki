@@ -6,6 +6,8 @@ _This will increase as common issues come to light_
 
 An important step was likely missed. Ensure that you have assigned your animation blueprint which contains morpher nodes to your mesh.
 
+If you are calling `Set Morph Value` on Begin Play then Morpher Set may not yet be initialized. Instead use the Morpher Set's `OnMorpherSetInitialized` event.
+
 ## Morpher stops working after changing set
 
 Ensure your Morpher node(s) have `bCanChangeMorpherSetDuringRuntime` enabled
