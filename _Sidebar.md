@@ -25,6 +25,7 @@ _Read these before getting started_
 ## Setup
 _Setup varies greatly depending on your project's needs. The video covers everything._
 * [Watch the Tutorial Video](https://youtu.be/sY7dgdVgQWM)
+* [Simple Setup Refresher](https://github.com/DrowningDragons/Morpher/wiki/Simple-Setup-Refresher)
 
 ## Guides
  * [Curve Handler](https://github.com/DrowningDragons/Morpher/wiki/Curve-Handler)
