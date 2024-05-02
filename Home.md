@@ -4,6 +4,8 @@
 
 **[Tutorial Video](https://youtu.be/sY7dgdVgQWM)**
 
+**[Tutorial VideoV2](https://youtu.be/i3nWQ3kEZis)**
+
 **[Support Discord Server](https://discord.gg/rk3VRYv)**
 
 ***
