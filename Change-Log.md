@@ -1,9 +1,5 @@
 ![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/MorpherLogo.png)
 
-### 2.1.0
-* Updated for 5.4 with experimental solution to resolve engine change to `CalculateComponentSpaceTransform()`
-* Added `MorpherVersioning.h` for improved engine version checks
-
 ### 2.0.1
 * Replaced incorrect `INDEX_NONE` checks with `UINT8_MAX` checks
 
