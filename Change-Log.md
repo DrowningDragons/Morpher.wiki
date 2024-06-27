@@ -1,5 +1,11 @@
 ![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/MorpherLogo.png)
 
+### 2.1.1
+* Fixed a bug (or typo) where checking CVar on gamethread instead of anythread resulted in a crash
+
+### 2.1.0
+* UE5.4 support
+
 ### 2.0.1
 * Replaced incorrect `INDEX_NONE` checks with `UINT8_MAX` checks
 
