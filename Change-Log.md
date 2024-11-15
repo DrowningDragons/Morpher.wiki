@@ -1,5 +1,14 @@
 ![](https://raw.githubusercontent.com/DrowningDragons/Morpher/main/MorpherLogo.png)
 
+### 2.2.0
+* 5.5 Support (no changes required, updating plugin version to upload for FAB)
+* Quality of Life Improvements for User-Error in Setup
+	* Add Toast notifications when Morpher fails due to user-error in setup
+		* Helps alleviate confusion when nothing happens in PIE
+	* Notify when attempting incorrectly to modify a default MorpherSet (vs an instanced Morpher Set)
+	* Notify attempts to set Morph Value when MorpherSet is not initialized
+		* You can disable these if undesired by setting bWarnWhenNotInitialized to false on the MorpherSet
+
 ### 2.1.1
 * Fixed a bug (or typo) where checking CVar on gamethread instead of anythread resulted in a crash
 
