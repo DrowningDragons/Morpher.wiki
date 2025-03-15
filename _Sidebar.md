@@ -8,6 +8,10 @@
 
 ***
 
+* [Gumroad Installation](https://github.com/DrowningDragons/Morpher/wiki/Gumroad-Installation)
+
+***
+
 ## Morpher
 * [Frequently Asked Questions](https://github.com/DrowningDragons/Morpher/wiki)
 * [Known Issues](https://github.com/DrowningDragons/Morpher/wiki/Known-Issues)
