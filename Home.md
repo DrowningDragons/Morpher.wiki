@@ -131,7 +131,7 @@ The bulk of the cost of running Morpher is always from evaluating the Morphs the
 
 It is possible to make morphs that are expensive. The most expensive morph that ships with Morpher is `Morph_Posture` - its doing a LOT!
 
-A single blendspace node is significantly more expensive than running Morpher.
+A single blendspace node is significantly more expensive than running Morpher. Evaluating at ~11μs (0.011ms).
 
 [Watch the tutorial from here for optimization tips](https://youtu.be/sY7dgdVgQWM?t=1346)
 
