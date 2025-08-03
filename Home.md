@@ -131,7 +131,7 @@ The bulk of the cost of running Morpher is always from evaluating the Morphs the
 
 It is possible to make morphs that are expensive. The most expensive morph that ships with Morpher is `Morph_Posture` - its doing a LOT!
 
-The included arm and leg length morphs cost 3μs to update from C++ or 16μs to update from BP - For reference 1ms is 1000μs, and this cost is incurred on Worker Threads. It is as close to 'free' in terms of performance cost as anything can ever be.
+A single blendspace node is significantly more expensive than running Morpher.
 
 [Watch the tutorial from here for optimization tips](https://youtu.be/sY7dgdVgQWM?t=1346)
 
